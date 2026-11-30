@@ -465,6 +465,7 @@ impl ClassicWallet {
 
         Ok(bitcoin_client
             .get_tx_out(&outpoint.txid, outpoint.vout)?
+            .tx_out
             .value
             .to_sat())
     }
